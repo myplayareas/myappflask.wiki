@@ -334,7 +334,7 @@ home.html
 
 ## 16. Redirects e Errors
 
-16.1 Redirect
+### 16.1 Redirect
 
 ```python
 from flask import abort, redirect, url_for
@@ -349,7 +349,7 @@ def login():
     this_is_never_executed()
 ```
 
-## 16.2 
+## 16.2 Page Errors
 
 By default a black and white error page is shown for each error code. 
 If you want to customize the error page, you can use the errorhandler() decorator:
