@@ -35,10 +35,10 @@ FlaskApplication
 ├── dao.py
 ├── ...
     └── static
-    ├── style.css
-    ├── plugins.js
-    └── images
-        ├── repository.png
+        ├── style.css
+        ├── plugins.js
+        └── images
+            ├── repository.png
         ├── ...            
 
     ├── uploads
