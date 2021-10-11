@@ -19,7 +19,7 @@ camadas de abstração prontas para banco de dados, não disponibiliza component
 e outras features mais comuns. Entretanto, é possível encontrar várias extensões do flask que permitem implementar 
 essas features como por exemplo o flask_sqlalchemy (componente ORM para acesso a banco de dados) e flask_wtf 
 (componentes de validação de formulário)
-Usa WerkZeug um WSGI (Web Server Gateway Interface) que interage com as requisições dos clientes.
+Usa [WerkZeug](https://werkzeug.palletsprojects.com/en/2.0.x/) um WSGI (Web Server Gateway Interface) que interage com as requisições dos clientes.
 Também usa o [Jinja](https://jinja.palletsprojects.com/en/3.0.x/) um web template engine que permite o uso de expressões Python e chamadas a alguns módulos e 
 componentes do flask de dentro de arquivos .html
 
