@@ -20,7 +20,7 @@ e outras features mais comuns. Entretanto, é possível encontrar várias extens
 essas features como por exemplo o flask_sqlalchemy (componente ORM para acesso a banco de dados) e flask_wtf 
 (componentes de validação de formulário)
 Usa WerkZeug um WSGI (Web Server Gateway Interface) que interage com as requisições dos clientes.
-Também usa o Jinja um web template engine que permite o uso de expressões Python e chamadas a alguns módulos e 
+Também usa o [Jinja](https://jinja.palletsprojects.com/en/3.0.x/) um web template engine que permite o uso de expressões Python e chamadas a alguns módulos e 
 componentes do flask de dentro de arquivos .html
 
 ## 2. Configuration and Conventios
