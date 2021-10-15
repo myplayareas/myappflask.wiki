@@ -582,3 +582,5 @@ def logout_page():
 Extensions are packages that help you accomplish common tasks. For example, Flask-SQLAlchemy provides SQLAlchemy 
 support that makes it simple and easy to use with Flask.
 For more on Flask extensions, see Extensions.
+
+## Trabalhando com Banco de Dados e ORM disponível em [link](https://github.com/myplayareas/myappflask/wiki/Ajustando-a-aplica%C3%A7%C3%A3o-para-usar-ORM-(Object%E2%80%93relational-mapping)-usando-o-SQLite)
