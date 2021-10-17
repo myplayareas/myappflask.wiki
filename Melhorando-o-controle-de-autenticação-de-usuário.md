@@ -69,3 +69,6 @@ from flask_login import UserMixin
 class Usuario(db.Model, UserMixin):
 ...
 ```
+
+## 4. Nos templates que manipulam sessão do usuário é preciso substituir o objeto usuario_logado por current_user
+...
