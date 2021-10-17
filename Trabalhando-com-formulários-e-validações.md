@@ -1,3 +1,23 @@
+## A estrutura deverá ficar assim:
+
+```bash
+.
+├── setvariables.sh
+├── run.py
+└── sysrepository
+    ├── __init__.py
+    ├── dao.py
+    ├── forms.py
+    ├── main.py
+    ├── sysrepository.db
+    └── templates
+        ├── home.html
+        ├── index.html
+        ├── login.html
+        ├── register.html
+        └── repository.html
+```
+
 ## 1. Crie o script forms.py
 
 ### 1.1 Crie as classes que vão representar os formulários da aplicação
