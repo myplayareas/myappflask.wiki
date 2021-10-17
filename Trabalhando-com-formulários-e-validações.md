@@ -121,3 +121,5 @@ No template register.html
 
 {{ form.hidden_tag() }}
 ```
+
+## Melhorando a manipulação de autenticação do usuário disponível em [link](https://github.com/myplayareas/myappflask/wiki/Melhorando-o-controle-de-autentica%C3%A7%C3%A3o-de-usu%C3%A1rio)
