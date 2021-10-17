@@ -2,37 +2,102 @@
 
 ## 1.1 Crie as classes que vão representar os formulários da aplicação
 
-## 1.2. Neste caso serão usados os módulos flask_wtf e wtforms
+## 1.2. Neste caso serão usados os módulos flask_wtf e wtforms para manipular e validar dados de formulários.
+
+```python
+from flask_wtf import FlaskForm
+from wtforms import StringField, PasswordField, SubmitField
+from wtforms.validators import Length, Email, DataRequired
+```
 
 ## 1.3. Crie a classe RegisterForm(FlaskForm):
+
+```python
+from flask_wtf import FlaskForm
+from wtforms import StringField, PasswordField, SubmitField
+from wtforms.validators import Length, Email, DataRequired
+
+class RegisterForm(FlaskForm):
+    name = StringField(label='Complete Name:', validators=[Length(min=2, max=50), DataRequired()])
+    username = StringField(label='User Name:', validators=[Length(min=2, max=30), DataRequired()])
+    email = StringField(label='Email Address:', validators=[Email(), DataRequired()])
+    password = PasswordField(label='Password:', validators=[Length(min=3), DataRequired()])
+    confirma_password = PasswordField(label='Confirm Password:', validators=[Length(min=3), DataRequired()])
+    submit = SubmitField(label='Create Account')
+```
 
 # 2. Faça a atualização do template register.html com o seguinte fragmento de código:
 
 ```html
-        <form method="POST" class="form-register" style="color:white">
-            <h1 class="h3 mb-3 font-weight-normal">
-                Please Create your Account
-            </h1>
+    <form method="POST" class="form-register">
+      {{ form.hidden_tag() }}
+      
+      <h1 class="h3 mb-3 font-weight-normal">
+          Please Create your Account
+      </h1>
 
-            <br>
-            {{ form.username.label() }}
-            {{ form.username(class="form-control", placeholder="User Name") }}
+      <br>
+      {{ form.name.label() }}
+      {{ form.name(class="form-control", placeholder="Complete Name") }}
 
-            {{ form.email.label() }}
-            {{ form.email(class="form-control", placeholder="Email Address") }}
+      {{ form.username.label() }}
+      {{ form.username(class="form-control", placeholder="User Name") }}
 
-            {{ form.password.label() }}
-            {{ form.password(class="form-control", placeholder="Password") }}
+      {{ form.email.label() }}
+      {{ form.email(class="form-control", placeholder="Email Address") }}
 
-            {{ form.confirma_password.label() }}
-            {{ form.confirma_password(class="form-control", placeholder="Confirm Password") }}
+      {{ form.password.label() }}
+      {{ form.password(class="form-control", placeholder="Password") }}
 
-            <br>
-            {{ form.submit(class="btn btn-lg btn-block btn-primary") }}
+      {{ form.confirma_password.label() }}
+      {{ form.confirma_password(class="form-control", placeholder="Confirm Password") }}
 
-        </form>
+      <br>
+      {{ form.submit(class="btn btn-lg btn-block btn-primary") }}
+
+  </form>
 ```
 
 # 3. Faça a atualização da função register_page para chamar o form e o conteúdo submetido
 
-# 4. No caso do uso de validação de forms do flaks_wtf e wtfforms é preciso gerar um token para cada form via CSRF token 
+Lembre-se de importar o módulo forms
+
+```python
+from sysrepository import forms
+```
+
+```python
+@app.route('/register', methods=['GET', 'POST'])
+def register_page():
+    form = forms.RegisterForm()
+
+    if form.validate_on_submit():
+        name = form.name.data
+        username = form.username.data
+        email = form.email.data
+        password = form.password.data
+        confirma_password = form.confirma_password.data
+
+        if repositorioUsuarios.consulta_usuario_por_nome(username) is None:
+            usuario = dao.Usuario(name=name, username=username, email=email, password=password)
+            repositorioUsuarios.insere_usuario(usuario)
+            flash(f'Usuario {usuario.username} inserido com sucesso!', category='success')
+            return redirect(url_for('login_page'))
+        flash(f'Usuário {username} já existe!', category='danger')
+
+    if form.errors != {}: #If there are not errors from the validations
+        for err_msg in form.errors.values():
+            flash(f'There was an error with creating a user: {err_msg}', category='danger')
+
+    return render_template('register.html', form=form)
+```
+
+# 4. No caso do uso de validação de forms do flaks_wtf e wtfforms é preciso gerar um token para cada form via CSRF token.
+
+No template register.html 
+
+```html
+<!-- Coloque dentro da tag form -->
+
+{{ form.hidden_tag() }}
+```
