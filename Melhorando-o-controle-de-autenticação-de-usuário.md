@@ -57,6 +57,8 @@ login_user(usuario)
 logout_user()
 ```
 
+### Nos demais trechos onde se usa session['user_id'] é preciso substituir por current_user.get_id()
+
 ### 3.3 Também é necessário fazer com que a classe Usuario herde UserMixin
 
 ```python
