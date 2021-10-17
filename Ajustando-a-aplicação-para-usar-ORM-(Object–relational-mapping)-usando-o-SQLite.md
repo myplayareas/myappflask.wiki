@@ -136,3 +136,5 @@ db.session.commit()
 ```
 
 ## 4. Faça os devidos ajustes no script main.py para manipular usuarios e repositorios.
+
+## Trabalhando com dados e validação de formulário disponível em [link](https://github.com/myplayareas/myappflask/wiki/Trabalhando-com-formul%C3%A1rios-e-valida%C3%A7%C3%B5es)
