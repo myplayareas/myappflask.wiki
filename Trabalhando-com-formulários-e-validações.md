@@ -1,8 +1,8 @@
-# 1. Crie o script forms.py
+## 1. Crie o script forms.py
 
-## 1.1 Crie as classes que vão representar os formulários da aplicação
+### 1.1 Crie as classes que vão representar os formulários da aplicação
 
-## 1.2. Neste caso serão usados os módulos flask_wtf e wtforms para manipular e validar dados de formulários.
+### 1.2. Neste caso serão usados os módulos flask_wtf e wtforms para manipular e validar dados de formulários.
 
 ```python
 from flask_wtf import FlaskForm
@@ -10,7 +10,7 @@ from wtforms import StringField, PasswordField, SubmitField
 from wtforms.validators import Length, Email, DataRequired
 ```
 
-## 1.3. Crie a classe RegisterForm(FlaskForm):
+### 1.3. Crie a classe RegisterForm(FlaskForm):
 
 ```python
 from flask_wtf import FlaskForm
@@ -26,7 +26,7 @@ class RegisterForm(FlaskForm):
     submit = SubmitField(label='Create Account')
 ```
 
-# 2. Faça a atualização do template register.html com o seguinte fragmento de código:
+## 2. Faça a atualização do template register.html com o seguinte fragmento de código:
 
 ```html
     <form method="POST" class="form-register">
@@ -58,7 +58,7 @@ class RegisterForm(FlaskForm):
   </form>
 ```
 
-# 3. Faça a atualização da função register_page para chamar o form e o conteúdo submetido
+## 3. Faça a atualização da função register_page para chamar o form e o conteúdo submetido
 
 Lembre-se de importar o módulo forms
 
@@ -92,7 +92,7 @@ def register_page():
     return render_template('register.html', form=form)
 ```
 
-# 4. No caso do uso de validação de forms do flaks_wtf e wtfforms é preciso gerar um token para cada form via CSRF token.
+## 4. No caso do uso de validação de forms do flaks_wtf e wtfforms é preciso gerar um token para cada form via CSRF token.
 
 No template register.html 
 
