@@ -130,7 +130,7 @@ db.session.commit()
 ### 3.3 Salva o repo1 no user1
 
 ```bash
-repo1.owner = User.query.filter_by(username='armando').first().id
+repo1.owner = Usuario.query.filter_by(username='armando').first().id
 db.session.add(repo1)
 db.session.commit()
 ```
