@@ -31,7 +31,7 @@ from flask_sqlalchemy import SQLAlchemy
 ### 2.2 Configura o banco sqlite e criar uma variável db para manipulação do banco
 
 ```python
-app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///msr.db'
+app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///sysrepository.db'
 app.config['SECRET_KEY'] = 'ec9439cfc6c796ae2029594d'
 
 db = SQLAlchemy(app)
