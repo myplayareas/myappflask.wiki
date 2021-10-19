@@ -22,13 +22,13 @@
 
 ## 2. Configurações que devem ser feitas no arquivo __init__.py 
 
-### 2.1 importar o módulo flask_sqlalchemy
+### 2.1 importar o módulo [flask_sqlalchemy](https://flask-sqlalchemy.palletsprojects.com/en/2.x/)
 
 ```python
 from flask_sqlalchemy import SQLAlchemy
 ```
 
-### 2.2 Configura o banco sqlite e criar uma variável db para manipulação do banco
+### 2.2 Configura o banco sqlite e criar uma variável db para [manipulação do banco](https://flask-sqlalchemy.palletsprojects.com/en/2.x/config/)
 
 ```python
 app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///sysrepository.db'
