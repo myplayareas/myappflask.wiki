@@ -39,6 +39,8 @@ db = SQLAlchemy(app)
 
 ### 2.3 No arquivo dao.py criar as classes Usuario, Repositorio baseadas em db.Model
 
+[Declaring Models](https://flask-sqlalchemy.palletsprojects.com/en/2.x/models/)
+
 ```python
 from sysrepository import db
 from datetime import datetime
