@@ -103,6 +103,8 @@ class RepositorioRepositorios:
 
 ## 3. Inicializar o banco de dados usando o SQlite
 
+[Select, Insert and Delete...](https://flask-sqlalchemy.palletsprojects.com/en/2.x/queries/)
+
 ### 3.1 Acessar o interpretador python na pasta da aplicação
 ```bash
 $ python3
