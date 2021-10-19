@@ -110,7 +110,7 @@ $ python3
 
 ```bash
 from sysrepository import db
-from sysrepository import Usuario, Repositorio
+from sysrepository.dao import Usuario, Repositorio
 
 db.drop_all()
 db.create_all()
