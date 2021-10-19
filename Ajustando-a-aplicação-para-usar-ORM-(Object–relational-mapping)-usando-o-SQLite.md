@@ -60,6 +60,7 @@ class Repositorio(db.Model):
     analysed = db.Column(db.Integer(), nullable=True, default=0)
     owner = db.Column(db.Integer(), db.ForeignKey('usuario.id'))
 ```
+[Criando relacionamentos](https://flask-sqlalchemy.palletsprojects.com/en/2.x/quickstart/#simple-relationships)
 
 ### 2.4 Criar as classes RepositorioUsuarios e RepositorioRepositorios para manipular usuarios e repositorios
 
