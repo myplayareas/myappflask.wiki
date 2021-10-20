@@ -1,4 +1,17 @@
-## A estrutura deverá ficar assim:
+Para trabalhar com formulários e validação dos dados de entrada a comunidade Flask criou as seguintes extensões:
+
+O [WTForms](https://wtforms.readthedocs.io/en/2.3.x/) é uma biblioteca flexível de validação e renderização de formulários para desenvolvimento web em Python. Ele pode funcionar com qualquer estrutura da web e mecanismo de modelo que você escolher. Suporta validação de dados, proteção [CSRF](https://en.wikipedia.org/wiki/Cross-site_request_forgery), internacionalização ([I18N](https://en.wikipedia.org/wiki/Internationalization_and_localization)) e muito mais.
+
+Elementos mais importantes: 
+* [Form](https://wtforms.readthedocs.io/en/2.3.x/forms/#the-form-class) class
+* [Fields](https://wtforms.readthedocs.io/en/2.3.x/fields/#field-definitions) class
+* [Validatators](https://wtforms.readthedocs.io/en/2.3.x/validators/) class
+
+Demo do uso do módulo WTForm em [Quickstart](https://flask-wtf.readthedocs.io/en/0.15.x/quickstart)
+
+[flask-wtf](https://flask-wtf.readthedocs.io/en/0.15.x) permite fazer a integração entre as ações do Flask e tratamentos realizados pelo WTForms, incluindo CSRF, upload de arquivo e reCAPTCHA.
+
+## A estrutura do projeto deverá ficar assim:
 
 ```bash
 .
@@ -19,19 +32,6 @@
 ```
 
 ## 1. Crie o script forms.py
-
-Para trabalhar com formulários e validação dos dados de entrada a comunidade Flask criou as seguintes extensões:
-
-O [WTForms](https://wtforms.readthedocs.io/en/2.3.x/) é uma biblioteca flexível de validação e renderização de formulários para desenvolvimento web em Python. Ele pode funcionar com qualquer estrutura da web e mecanismo de modelo que você escolher. Suporta validação de dados, proteção [CSRF](https://en.wikipedia.org/wiki/Cross-site_request_forgery), internacionalização ([I18N](https://en.wikipedia.org/wiki/Internationalization_and_localization)) e muito mais.
-
-Elementos mais importantes: 
-* [Form](https://wtforms.readthedocs.io/en/2.3.x/forms/#the-form-class) class
-* [Fields](https://wtforms.readthedocs.io/en/2.3.x/fields/#field-definitions) class
-* [Validatators](https://wtforms.readthedocs.io/en/2.3.x/validators/) class
-
-Demo do uso do módulo WTForm em [Quickstart](https://flask-wtf.readthedocs.io/en/0.15.x/quickstart)
-
-[flask-wtf](https://flask-wtf.readthedocs.io/en/0.15.x) permite fazer a integração entre as ações do Flask e tratamentos realizados pelo WTForms, incluindo CSRF, upload de arquivo e reCAPTCHA.
 
 ### 1.1 Crie as classes que vão representar os formulários da aplicação
 
