@@ -39,13 +39,15 @@ Demo do uso do módulo WTForm em [Quickstart](https://flask-wtf.readthedocs.io/e
 
 #... manipula o formulario de Registro e dados do novo usuario
 class RegisterForm(FlaskForm):
+...
 
 #... manipula o formulário de Login e seus dados
 class LoginForm(FlaskForm):
+...
 
 #... manipula o formulário de Repositorio e seus dados
 class RepositoryForm(FlaskForm):
-#...
+...
 ```
 
 ### 1.2. Neste caso serão usados os módulos flask_wtf e wtforms para manipular e validar dados de formulários.
