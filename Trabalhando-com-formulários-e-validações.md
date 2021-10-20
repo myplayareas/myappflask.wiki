@@ -36,11 +36,14 @@ Demo do uso do módulo WTForm em [Quickstart](https://flask-wtf.readthedocs.io/e
 ### 1.1 Crie as classes que vão representar os formulários da aplicação
 
 ```python
-#...
+
+#... manipula o formulario de Registro e dados do novo usuario
 class RegisterForm(FlaskForm):
-#...
+
+#... manipula o formulário de Login e seus dados
 class LoginForm(FlaskForm):
-#...
+
+#... manipula o formulário de Repositorio e seus dados
 class RepositoryForm(FlaskForm):
 #...
 ```
