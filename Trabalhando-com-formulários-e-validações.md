@@ -22,7 +22,7 @@
 
 Para trabalhar com formulários e validação dos dados de entrada a comunidade criou as seguintes extensões:
 
-O [WTForms](https://wtforms.readthedocs.io/en/2.3.x/) é uma biblioteca flexível de validação e renderização de formulários para desenvolvimento web em Python. Ele pode funcionar com qualquer estrutura da web e mecanismo de modelo que você escolher. Suporta validação de dados, proteção CSRF, internacionalização (I18N) e muito mais.
+O [WTForms](https://wtforms.readthedocs.io/en/2.3.x/) é uma biblioteca flexível de validação e renderização de formulários para desenvolvimento web em Python. Ele pode funcionar com qualquer estrutura da web e mecanismo de modelo que você escolher. Suporta validação de dados, proteção [CSRF](https://en.wikipedia.org/wiki/Cross-site_request_forgery), internacionalização ([I18N](https://en.wikipedia.org/wiki/Internationalization_and_localization)) e muito mais.
 
 Elementos mais importantes: 
 * [Form](https://wtforms.readthedocs.io/en/2.3.x/forms/#the-form-class) class
