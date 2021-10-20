@@ -142,4 +142,45 @@ db.session.commit()
 
 ## 4. Faça os devidos ajustes no script main.py para manipular usuarios e repositorios.
 
+## 5. Para não precisar inicializar o banco manualmente (item 3) faça as seguintes atualizações nos arquivos __init__.py e run.py:
+
+__init__.py
+
+```python
+from flask import Flask
+from flask_sqlalchemy import SQLAlchemy
+
+app = Flask(__name__)
+
+banco_de_dados = 'sysrepository.db'
+app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///' + banco_de_dados
+app.config['SECRET_KEY'] = 'ec9439cfc6c796ae2029594d'
+
+db = SQLAlchemy(app)
+
+from sysrepository import main
+```
+
+run.py
+
+```python
+from sysrepository import app
+from sysrepository import db, banco_de_dados
+from sysrepository.dao import Usuario, Repositorio
+
+CRIA_BANCO_VAZIO = False
+
+try:
+    if CRIA_BANCO_VAZIO:
+        # Cria um banco vazio
+        db.drop_all()
+        db.create_all()
+        print(f'Banco {banco_de_dados} criado com sucesso!')
+except Exception as e:
+    print(f'Erro ao criar o Banco {banco_de_dados} - {e}')
+
+if __name__ == '__main__':
+    app.run(debug=True)
+```
+
 ## Trabalhando com dados e validação de formulário disponível em [link](https://github.com/myplayareas/myappflask/wiki/Trabalhando-com-formul%C3%A1rios-e-valida%C3%A7%C3%B5es)
