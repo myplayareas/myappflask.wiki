@@ -20,6 +20,19 @@
 
 ## 1. Crie o script forms.py
 
+Para trabalhar com formulários e validação dos dados de entrada a comunidade criou as seguintes extensões:
+
+O [WTForms](https://wtforms.readthedocs.io/en/2.3.x/) é uma biblioteca flexível de validação e renderização de formulários para desenvolvimento web em Python. Ele pode funcionar com qualquer estrutura da web e mecanismo de modelo que você escolher. Suporta validação de dados, proteção CSRF, internacionalização (I18N) e muito mais.
+
+Elementos mais importantes: 
+* [Form](https://wtforms.readthedocs.io/en/2.3.x/forms/#the-form-class) class
+* [Fields](https://wtforms.readthedocs.io/en/2.3.x/fields/#field-definitions) class
+* [Validatators](https://wtforms.readthedocs.io/en/2.3.x/validators/) class
+
+Demo do uso do módulo WTForm em [Quickstart](https://flask-wtf.readthedocs.io/en/0.15.x/quickstart)
+
+[flask-wtf](https://flask-wtf.readthedocs.io/en/0.15.x) permite fazer a integração entre as ações do Flask e tratamentos realizados pelo WTForms, incluindo CSRF, upload de arquivo e reCAPTCHA.
+
 ### 1.1 Crie as classes que vão representar os formulários da aplicação
 
 ### 1.2. Neste caso serão usados os módulos flask_wtf e wtforms para manipular e validar dados de formulários.
