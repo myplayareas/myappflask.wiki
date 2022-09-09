@@ -23,7 +23,7 @@ Usa [WerkZeug](https://werkzeug.palletsprojects.com/en/2.0.x/) um WSGI (Web Serv
 Também usa o [Jinja](https://jinja.palletsprojects.com/en/3.0.x/) um web template engine que permite o uso de expressões Python e chamadas a alguns módulos e 
 componentes do flask de dentro de arquivos .html
 
-## 2. Configuration and Conventios
+## 2. Configuration and Conventions
 
 Definições padrões para uso de templates e arquivos estáticos como organização de aplicações flask:
 
