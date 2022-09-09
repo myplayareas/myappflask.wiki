@@ -175,6 +175,7 @@ try:
         # Cria um banco vazio
         db.drop_all()
         db.create_all()
+        db.session.commit()
         print(f'Banco {banco_de_dados} criado com sucesso!')
 except Exception as e:
     print(f'Erro ao criar o Banco {banco_de_dados} - {e}')
